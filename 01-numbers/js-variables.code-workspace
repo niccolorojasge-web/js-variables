@@ -1,0 +1,19 @@
+{
+	"folders": [
+		{
+			"name": "01-numbers",
+			"path": "."
+		},
+		{
+			"name": "js-variables",
+			"path": "../../../Documents/boolean/js-variables"
+		},
+		{
+			"name": "02-strings",
+			"path": "../02-strings"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "02-strings"
+	}
+}
